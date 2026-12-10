@@ -17,15 +17,15 @@ Estudiante de 3º de **Ingeniería Informática del Software** en la **Universid
 
 También desarrollo videojuegos en **Roblox** (Luau) con **SK Studios**, y en la carrera trabajo en equipo con Scrum y GitHub. Ahora me estoy formando en **inteligencia artificial**.
 
-```js
-const alejandro = {
-  ubicacion: "Asturias, España",
-  estudios: "Ingeniería Informática del Software – Universidad de Oviedo (3º)",
-  ahora: ["BitQuest con AppSturias", "Videojuegos en Roblox con SK Studios"],
-  aprendiendo: ["inteligencia artificial"],
-  intereses: ["desarrollo web", "apps móviles", "videojuegos", "IA"],
-  buscando: "prácticas para aportar y seguir aprendiendo"
-};
+```python
+alejandro = {
+    "ubicacion": "Asturias, España",
+    "estudios": "Ingeniería Informática del Software – Universidad de Oviedo (3º)",
+    "ahora": ["BitQuest con AppSturias", "Videojuegos en Roblox con SK Studios"],
+    "aprendiendo": ["inteligencia artificial"],
+    "intereses": ["desarrollo web", "apps móviles", "videojuegos", "IA"],
+    "buscando": "prácticas para aportar y seguir aprendiendo",
+}
 ```
 
 ## 🎓 Formación
@@ -42,9 +42,9 @@ const alejandro = {
 
 **[Radio Taxi Langreo](https://github.com/Harchi18/radiotaxilangreo)**
 
-Web de una empresa real de taxis 24 h en Langreo y toda Asturias. Se genera automáticamente con GitHub Actions.
+Web de una empresa real de taxis 24 h en Langreo y toda Asturias. Se publica automáticamente con GitHub Actions.
 
-`HTML` · `CSS` · `JavaScript` · `GitHub Actions`
+`HTML` · `CSS` · `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +75,7 @@ Desarrollo de juegos en Roblox Studio: sistemas cliente/servidor, combate, anima
 <details open>
 <summary><b>Lenguajes</b></summary>
 <br>
-<img src="https://skillicons.dev/icons?i=dart,js,html,css,lua" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,dart,lua,html,css" />
 </details>
 
 <details open>
@@ -87,5 +87,5 @@ Desarrollo de juegos en Roblox Studio: sistemas cliente/servidor, combate, anima
 <details open>
 <summary><b>Herramientas</b></summary>
 <br>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,blender,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,blender,vscode,visualstudio,eclipse" />
 </details>
