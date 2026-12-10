@@ -17,15 +17,16 @@ Estudiante de 3º de **Ingeniería Informática del Software** en la **Universid
 
 También desarrollo videojuegos en **Roblox** (Luau) con **SK Studios**, y en la carrera trabajo en equipo con Scrum y GitHub. Ahora me estoy formando en **inteligencia artificial**.
 
-```python
-alejandro = {
-    "ubicacion": "Asturias, España",
-    "estudios": "Ingeniería Informática del Software – Universidad de Oviedo (3º)",
-    "ahora": ["BitQuest con AppSturias", "Videojuegos en Roblox con SK Studios"],
-    "aprendiendo": ["inteligencia artificial"],
-    "intereses": ["desarrollo web", "apps móviles", "videojuegos", "IA"],
-    "buscando": "prácticas para aportar y seguir aprendiendo",
-}
+```yaml
+alejandro:
+  ubicacion: Asturias, España
+  estudios: Ingeniería Informática del Software – Universidad de Oviedo (3º)
+  ahora:
+    - BitQuest con AppSturias
+    - Videojuegos en Roblox con SK Studios
+  aprendiendo: inteligencia artificial
+  intereses: [desarrollo web, apps móviles, videojuegos, IA]
+  buscando: prácticas para aportar y seguir aprendiendo
 ```
 
 ## 🎓 Formación
